@@ -1,0 +1,19 @@
+time_ns,window_ns,case_id,reset,enable,input_a,input_b,expected,observed,status,note
+5,0-5,T01,0,0,0,0,0,0,PASS,Supplied practice vector
+10,5-10,T02,0,0,0,1,0,0,PASS,Supplied practice vector
+15,10-15,T03,0,0,1,0,0,0,PASS,Supplied practice vector
+20,15-20,T04,0,0,1,1,0,0,PASS,Supplied practice vector
+25,20-25,T05,0,1,0,0,0,0,PASS,Supplied practice vector
+30,25-30,T06,0,1,0,1,0,0,PASS,Supplied practice vector
+35,30-35,T07,0,1,1,0,0,0,PASS,Supplied practice vector
+40,35-40,T08,0,1,1,1,1,1,PASS,Supplied practice vector
+45,40-45,T09,1,0,0,0,0,0,PASS,Supplied practice vector
+50,45-50,T10,1,0,0,1,0,0,PASS,Supplied practice vector
+55,50-55,T11,1,0,1,0,0,0,PASS,Supplied practice vector
+60,55-60,T12,1,0,1,1,0,0,PASS,Supplied practice vector
+65,60-65,T13,1,1,0,0,0,0,PASS,Supplied practice vector
+70,65-70,T14,1,1,0,1,0,0,PASS,Supplied practice vector
+75,70-75,T15,1,1,1,0,0,0,PASS,Supplied practice vector
+80,75-80,T16,1,1,1,1,0,0,PASS,Supplied practice vector
+85,80-85,MISSING_A,0,1,Z,1,X,X,PASS,Synthetic missing-input case (blank input_a treated as high-Z / Z)
+90,85-90,INVALID_RESET,X,1,1,1,X,X,PASS,Synthetic constraint violation (reset=X violates binary {0

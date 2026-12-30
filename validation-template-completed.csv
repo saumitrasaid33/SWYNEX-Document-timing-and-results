@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T08,"Normal input (all enabled & active: reset=0, enable=1, input_a=1, input_b=1 @ 35-40 ns)",1,1,PASS,results/timing-simulation.log (t=40ns); results/timing-waveform.png; results/timing-simulation-results.csv
+MISSING_A,"Missing or empty input (synthetic blank input_a driven as Z; reset=0, enable=1, input_b=1 @ 80-85 ns)",X,X,PASS (X-prop verified),results/timing-simulation.log (t=85ns); results/timing-waveform.png; data/working/synthetic-edge-cases.csv
+INVALID_RESET,"Constraint violation (synthetic unknown reset=X violating binary {0,1} constraint @ 85-90 ns)",X,X,PASS (X-prop verified),results/timing-simulation.log (t=90ns); results/timing-waveform.png; data/working/synthetic-edge-cases.csv

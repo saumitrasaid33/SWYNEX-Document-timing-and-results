@@ -1,0 +1,6 @@
+parameter,value,basis,limitation_note
+Timescale,1ns / 1ps,tb_digital_controller.v directive,Simulation resolution only; no wire/cell SDF delay
+Clock Domain,None (Purely Combinational),digital_controller.v (no posedge/negedge),Setup/hold/Fmax/skew/jitter do not apply
+Stimulus Step,#5 ns per vector (0-90 ns total),tb_digital_controller.v run_case task,Functional dwell time; not hardware propagation delay
+Evaluation Semantics,4-state Verilog (0/1/X/Z),Case equality (===) in testbench,Blank input_a=Z; invalid reset=X propagate to y=X
+Physical Signoff,Not Performed (Out of Scope),Task 04 Brief requirement,No synthesis, P&R, parasitic extraction, or STA signoff
